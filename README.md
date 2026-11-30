@@ -30,7 +30,7 @@ Total: **10,240** lines of code across **55** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,111 · **Forks**: 37 · **Open issues**: 43 · **Contributors**: 13
+- **Stars**: 1,110 · **Forks**: 37 · **Open issues**: 43 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -40,12 +40,12 @@ Total: **10,240** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 2 | 12 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 3 | 12 |
-| last180d | 2026-06-02 | 0 | 1 | 5 | 1 | 8 | 17 |
-| 360d | 2025-12-04 | 0 | 2 | 9 | 9 | 16 | 51 |
-| last720d | 2024-12-09 | 0 | 14 | 10 | 20 | 23 | 603 |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 2 | 12 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 3 | 12 |
+| last180d | 2026-06-03 | 0 | 1 | 5 | 1 | 8 | 16 |
+| 360d | 2025-12-05 | 0 | 2 | 9 | 9 | 16 | 51 |
+| last720d | 2024-12-10 | 0 | 14 | 10 | 20 | 23 | 603 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for wiremix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:22:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:51:57Z._
