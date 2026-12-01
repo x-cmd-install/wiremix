@@ -10,19 +10,33 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: wiremix
-  visiblename: wiremix
-  version: 0.9.0
+- repo: liguros_develop
+  srcname: media-sound/wiremix
+  visiblename: media-sound/wiremix
+  version: 0.11.0
   origversion: null
-  status: outdated
-  summary: Simple TUI mixer for PipeWire
+  status: newest
+  summary: A TUI mixer for PipeWire
   maintainers:
-    - tom@ldtlb.com
+    - chutzpah@gentoo.org
   licenses:
-    - Apache-2.0
-    - MIT
-- repo: parabola
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
+  categories:
+    - media-sound
+- repo: liguros_develop
+  srcname: media-sound/wiremix
+  visiblename: media-sound/wiremix
+  version: 0.10.0
+  origversion: 0.10.0-r1
+  status: legacy
+  summary: A TUI mixer for PipeWire
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
+  categories:
+    - media-sound
+- repo: manjaro_stable
   subrepo: extra
   srcname: wiremix
   binname: wiremix
@@ -34,69 +48,31 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: nix_stable_26_05
-  srcname: wiremix
-  visiblename: wiremix
-  version: 0.10.0
-  origversion: null
-  status: outdated
-  summary: Simple TUI mixer for PipeWire
-  maintainers:
-    - tom@ldtlb.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: starkos
+- repo: manjaro_testing
   subrepo: extra
-  srcname: wiremix
-  visiblename: wiremix
-  version: 0.11.0
-  origversion: 0.11.0-1
-  status: newest
-  summary: A simple TUI audio mixer for PipeWire
-  maintainers:
-    - starkos@disroot.org
-- repo: nix_unstable
-  srcname: wiremix
-  visiblename: wiremix
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: Simple TUI mixer for PipeWire
-  maintainers:
-    - tom@ldtlb.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: wiremix
-  binnames:
-    - wiremix
-    - wiremix-debuginfo
-    - wiremix-debugsource
-  visiblename: wiremix
-  version: 0.11.0~0
-  origversion: 0.11.0~0-1.4
-  status: newest
-  summary: Simple TUI audio mixer for PipeWire
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: void_x86_64
-  subrepo: x86_64
   srcname: wiremix
   binname: wiremix
   visiblename: wiremix
   version: 0.11.0
-  origversion: 0.11.0_1
+  origversion: 0.11.0-2
   status: newest
-  summary: Simple TUI audio mixer for PipeWire
-  maintainers:
-    - cat@thenight.club
+  summary: A simple TUI audio mixer for PipeWire
   licenses:
-    - MIT OR Apache-2.0
+    - MIT
+    - Apache-2.0
+- repo: liguros_stable
+  srcname: media-sound/wiremix
+  visiblename: media-sound/wiremix
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: A TUI mixer for PipeWire
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
+  categories:
+    - media-sound
 - repo: alpine_edge
   subrepo: testing
   srcname: wiremix
@@ -193,6 +169,19 @@
   origversion: null
   status: newest
   summary: A TUI mixer for PipeWire
+- repo: liguros_develop
+  srcname: media-sound/wiremix
+  visiblename: media-sound/wiremix
+  version: 0.7.0
+  origversion: null
+  status: legacy
+  summary: A TUI mixer for PipeWire
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
+  categories:
+    - media-sound
 - repo: debian_unstable
   subrepo: sid/main
   srcname: wiremix
@@ -386,6 +375,108 @@
     - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
   categories:
     - media-sound
+- repo: nix_stable_25_11
+  srcname: wiremix
+  visiblename: wiremix
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: Simple TUI mixer for PipeWire
+  maintainers:
+    - tom@ldtlb.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_26_05
+  srcname: wiremix
+  visiblename: wiremix
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Simple TUI mixer for PipeWire
+  maintainers:
+    - tom@ldtlb.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_unstable
+  srcname: wiremix
+  visiblename: wiremix
+  version: 0.11.0
+  origversion: null
+  status: newest
+  summary: Simple TUI mixer for PipeWire
+  maintainers:
+    - tom@ldtlb.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: wiremix
+  binnames:
+    - wiremix
+    - wiremix-debuginfo
+    - wiremix-debugsource
+  visiblename: wiremix
+  version: 0.11.0~0
+  origversion: 0.11.0~0-1.4
+  status: newest
+  summary: Simple TUI audio mixer for PipeWire
+  licenses:
+    - MIT OR Apache-2.0
+  categories:
+    - Unspecified
+- repo: opensuse_multimedia_apps_tumbleweed
+  srcname: wiremix
+  binnames:
+    - wiremix
+    - wiremix-debuginfo
+    - wiremix-debugsource
+  visiblename: wiremix
+  version: 0.11.0~0
+  origversion: 0.11.0~0-1.21
+  status: newest
+  summary: Simple TUI audio mixer for PipeWire
+  licenses:
+    - MIT OR Apache-2.0
+  categories:
+    - Unspecified
+- repo: parabola
+  subrepo: extra
+  srcname: wiremix
+  binname: wiremix
+  visiblename: wiremix
+  version: 0.11.0
+  origversion: 0.11.0-2
+  status: newest
+  summary: A simple TUI audio mixer for PipeWire
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: starkos
+  subrepo: extra
+  srcname: wiremix
+  visiblename: wiremix
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: newest
+  summary: A simple TUI audio mixer for PipeWire
+  maintainers:
+    - starkos@disroot.org
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: wiremix
+  binname: wiremix
+  visiblename: wiremix
+  version: 0.11.0
+  origversion: 0.11.0_1
+  status: newest
+  summary: Simple TUI audio mixer for PipeWire
+  maintainers:
+    - cat@thenight.club
+  licenses:
+    - MIT OR Apache-2.0
 - repo: vylen
   subrepo: community
   srcname: wiremix
@@ -396,94 +487,3 @@
   summary: A simple TUI audio mixer for PipeWire
   maintainers:
     - wonkru-dev@proton.me
-- repo: liguros_stable
-  srcname: media-sound/wiremix
-  visiblename: media-sound/wiremix
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: A TUI mixer for PipeWire
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
-  categories:
-    - media-sound
-- repo: liguros_develop
-  srcname: media-sound/wiremix
-  visiblename: media-sound/wiremix
-  version: 0.7.0
-  origversion: null
-  status: legacy
-  summary: A TUI mixer for PipeWire
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
-  categories:
-    - media-sound
-- repo: liguros_develop
-  srcname: media-sound/wiremix
-  visiblename: media-sound/wiremix
-  version: 0.11.0
-  origversion: null
-  status: newest
-  summary: A TUI mixer for PipeWire
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
-  categories:
-    - media-sound
-- repo: liguros_develop
-  srcname: media-sound/wiremix
-  visiblename: media-sound/wiremix
-  version: 0.10.0
-  origversion: 0.10.0-r1
-  status: legacy
-  summary: A TUI mixer for PipeWire
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD ISC MIT Unicode-3.0 ZLIB'
-  categories:
-    - media-sound
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: wiremix
-  binname: wiremix
-  visiblename: wiremix
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: newest
-  summary: A simple TUI audio mixer for PipeWire
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: wiremix
-  binname: wiremix
-  visiblename: wiremix
-  version: 0.11.0
-  origversion: 0.11.0-2
-  status: newest
-  summary: A simple TUI audio mixer for PipeWire
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: opensuse_multimedia_apps_tumbleweed
-  srcname: wiremix
-  binnames:
-    - wiremix
-    - wiremix-debuginfo
-    - wiremix-debugsource
-  visiblename: wiremix
-  version: 0.11.0~0
-  origversion: 0.11.0~0-1.19
-  status: newest
-  summary: Simple TUI audio mixer for PipeWire
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
